@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dear Earth - Game</title>
+
+    <!-- Load p5.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.js"></script>
+  <!-- Load p5.sound.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/addons/p5.sound.min.js"></script>
+    <script src="https://unpkg.com/@gohai/p5.webserial@^1/libraries/p5.webserial.js"></script>
+
+
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- home Screen -->
+    <div id="start-screen">
+        <!-- Background GIF -->
+        <div id="background-gif"></div>
+        
+
+        <!-- Title -->
+        <h1 id="game-title">Dear Earth</h1>
+        
+
+        <!-- Quote -->
+        <p id="game-quote">
+            "No. This is somewhere to be. This is all you have, but it's still something. 
+            Streets and sodium lights. The sky, the world. You're still alive."
+            <br> — Disco Elysium
+        </p>
+        <h3 id="game-note"> Note: Wearing headphones will enhance your experience</h3>
+
+        <!-- Start Game Button -->
+        <button id="start-button" onclick="startGame()">Start Game</button>
+
+    </div>
+
+    <div id="game-container" style="display: none;"></div>
+  
+
+    <!-- Load Game Script -->
+    <script src="sketch.js"></script>
+</body>
+</html>

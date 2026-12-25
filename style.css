@@ -1,0 +1,96 @@
+/*Fullscreen Start Screen */
+#start-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-family: "CustomFont", sans-serif;
+}
+
+@font-face {
+    font-family: "CustomFont";
+    src: url("assets/font.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Background GIF */
+#background-gif {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('assets/home.gif') no-repeat center center;
+    background-size: cover;
+    filter: brightness(0.5); /* Darken the GIF for better text visibility */
+    z-index: -1; /* Keeps it behind text */
+}
+
+/* Game Title */
+#game-title {
+    font-family: "CustomFont", sans-serif;
+    font-size: 80px;
+    font-weight: bold;
+    color: #ffdd57;
+    text-shadow: 3px 3px 5px rgba(255, 221, 87, 0.7);
+    margin-bottom: 20px;
+}
+
+/* Game Quote */
+#game-quote {
+    font-family: "CustomFont", sans-serif;
+    font-size: 30px;
+    font-style: italic;
+    color: #ddd;
+    width: 60%;
+    margin-bottom: 40px;
+}
+
+/* Start Button */
+#start-button {
+    font-family: "CustomFont", sans-serif;
+    background-color: #F7FB14;
+    color: rgb(0,0,0);
+    font-size: 20px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+#start-button:hover {
+    background-color: #327245;
+    transform: scale(1.1);
+}
+
+/* Button Styling */
+button {
+  font-family: "CustomFont", sans-serif;
+  background: #ff9800;
+  border: none;
+  padding: 10px 10px;
+  font-size: 18px;
+  font-weight: bold;
+  color: rgb(0,0,0);
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s ease-in-out;
+}
+
+/* Hover effect */
+button:hover {
+  background: #FFC7B5;
+  transform: scale(1.1);
+}
